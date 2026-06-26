@@ -1,0 +1,16 @@
+{
+    "schema_version": "v1",
+    "name_for_human": "lyra-registry",
+    "name_for_model": "lyra_registry",
+    "description_for_human": "Lyra Registry is a Next.js and Postgres REST API that catalogs, scores and serves metadata for crypto and DeFi MCP tools, with search, trending, categories and a discovery queue.",
+    "description_for_model": "Lyra Registry is a Next.js and Postgres REST API that catalogs, scores and serves metadata for crypto and DeFi MCP tools, with search, trending, categories and a discovery queue. Read endpoints need no key. Write endpoints need an Authorization: Bearer key.",
+    "auth": {
+        "type": "none"
+    },
+    "api": {
+        "type": "none"
+    },
+    "logo_url": "https://github.com/Baxter3664.png",
+    "contact_email": "Baxter3664@users.noreply.github.com",
+    "legal_info_url": "https://github.com/Baxter3664/Crypto-Checkout-Sdk/blob/main/LICENSE"
+}
