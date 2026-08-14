@@ -1,0 +1,16 @@
+{
+  "name": "lyra-registry",
+  "version": "1.0.5",
+  "description": "Run and query the Lyra Registry REST API that catalogs and scores crypto and DeFi MCP tools.",
+  "author": {
+    "name": "Baxter3664"
+  },
+  "repository": "https://github.com/Baxter3664/Crypto-Checkout-Sdk",
+  "homepage": "https://lyra-registry.modelcontextprotocol.name",
+  "keywords": [
+    "registry",
+    "mcp-tools",
+    "crypto",
+    "api"
+  ]
+}
