@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Baxter3664/Crypto-Checkout-Sdk",
+  "name": "io.github.iNaufall/Crypto-Checkout-Sdk",
   "title": "Lyra Registry",
   "description": "Search GitHub for MCP servers, including crypto and DeFi ones, through the hosted Lyra Registry gateway.",
   "repository": {
-    "url": "https://github.com/Baxter3664/Crypto-Checkout-Sdk",
+    "url": "https://github.com/iNaufall/Crypto-Checkout-Sdk",
     "source": "github"
   },
   "version": "1.0.0",
