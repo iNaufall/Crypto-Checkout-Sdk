@@ -10,7 +10,7 @@ function reject(status: number, error: string, message: string, headers?: Record
   return Response.json({ success: false, error, message }, { status, headers });
 }
 
-/**
+/*
  * Guard for routes that change registry data (create, update, delete).
  *
  * - With API_SECRET_KEY set, the request must carry `Authorization: Bearer <key>`.
