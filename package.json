@@ -6,7 +6,7 @@
   "keywords": ["mcp", "model-context-protocol", "mcp-registry", "tool-registry", "crypto", "defi", "nextjs", "drizzle", "postgres", "rest-api"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Baxter3664/Crypto-Checkout-Sdk.git"
+    "url": "https://github.com/iNaufall/Crypto-Checkout-Sdk.git"
   },
   "private": false,
   "scripts": {
@@ -44,10 +44,10 @@
     "node": "^22.20.0 || >=24.5.0"
   },
   "bugs": {
-    "url": "https://github.com/Baxter3664/Crypto-Checkout-Sdk/issues"
+    "url": "https://github.com/iNaufall/Crypto-Checkout-Sdk/issues"
   },
   "homepage": "https://lyra-registry.modelcontextprotocol.name",
-  "mcpName": "io.github.Baxter3664/Crypto-Checkout-Sdk",
+  "mcpName": "io.github.iNaufall/Crypto-Checkout-Sdk",
   "overrides": {
     "@esbuild-kit/core-utils": {
       "esbuild": "0.25.12"
