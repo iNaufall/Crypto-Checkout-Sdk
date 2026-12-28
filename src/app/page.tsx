@@ -1,5 +1,4 @@
 import Link from 'next/link';
-
 /**
  * Base URL used in the copy/paste curl examples below.
  * Set NEXT_PUBLIC_REGISTRY_URL to your deployment's origin; falls back to the
