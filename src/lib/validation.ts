@@ -3,7 +3,6 @@ import { z } from 'zod';
 /**
  * Zod validation schemas for API requests and responses
  */
-
 // Tool input schema validation
 export const toolInputSchema = z.object({
   type: z.literal('object').optional(),
