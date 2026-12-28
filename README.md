@@ -22,7 +22,7 @@ It ships as source you run yourself. The public demo deployment is offline, and 
 ## Quick start
 
 ```bash
-git clone https://github.com/Baxter3664/Crypto-Checkout-Sdk.git
+git clone https://github.com/iNaufall/Crypto-Checkout-Sdk.git
 cd lyra-registry
 npm install
 cp .env.example .env     # set DATABASE_URL to a Neon Postgres connection string
@@ -252,9 +252,9 @@ The [LICENSE](LICENSE) file is a proprietary, all rights reserved license. The c
 
 ## Related projects
 
-- [Lyra](https://github.com/Baxter3664/Lyra), the MCP server the seed script can import from
-- [lyra-intel](https://github.com/Baxter3664/lyra-intel), a code analysis CLI from the same author
-- [SperaxOS](https://github.com/Baxter3664/SperaxOS), the source of the scoring algorithm
+- [Lyra](https://github.com/iNaufall/Lyra), the MCP server the seed script can import from
+- [lyra-intel](https://github.com/iNaufall/lyra-intel), a code analysis CLI from the same author
+- [SperaxOS](https://github.com/iNaufall/SperaxOS), the source of the scoring algorithm
 
 ## License
 
