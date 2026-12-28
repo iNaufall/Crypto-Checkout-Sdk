@@ -75,3 +75,4 @@ test('POST /api/discovery stays open for public submissions', () => {
 test('POST /api/tools stores the submitted hasTools flag instead of forcing true', () => {
   assert.doesNotMatch(source('src/app/api/tools/route.ts'), /hasTools:\s*toolData\.hasTools\s*\|\|\s*true/);
 });
+
