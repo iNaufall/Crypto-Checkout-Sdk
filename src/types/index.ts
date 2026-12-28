@@ -1,7 +1,6 @@
 /**
  * Type definitions for Lyra Registry
  */
-
 // Re-export database types
 export type {
   Tool,
