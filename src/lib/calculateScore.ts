@@ -9,7 +9,6 @@
  * - B: 60-79% with all required items  
  * - F: <60% or missing required items
  */
-
 export interface ScoreItem {
   check: boolean;
   required?: boolean;
