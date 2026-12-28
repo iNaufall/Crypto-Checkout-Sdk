@@ -5,7 +5,7 @@ Lyra Registry is a Next.js and Postgres REST API that catalogs, scores and serve
 ## Clone and install
 
 ```bash
-git clone https://github.com/Baxter3664/Crypto-Checkout-Sdk.git
+git clone https://github.com/iNaufall/Crypto-Checkout-Sdk.git
 cd lyra-registry
 npm install
 ```
