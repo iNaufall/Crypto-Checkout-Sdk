@@ -10,7 +10,7 @@ Lyra Registry is a Next.js and Postgres REST API that catalogs, scores and serve
 ## Install and run
 
 ```bash
-git clone https://github.com/Baxter3664/Crypto-Checkout-Sdk.git
+git clone https://github.com/iNaufall/Crypto-Checkout-Sdk.git
 cd lyra-registry
 npm install
 cp .env.example .env     # set DATABASE_URL
@@ -36,5 +36,5 @@ Set `API_SECRET_KEY` in `.env` if you want to send write requests with `Authoriz
 ## Next steps
 
 - [Examples](./examples.md) shows API requests.
-- The [README](https://github.com/Baxter3664/Crypto-Checkout-Sdk#readme) has the API reference, trust score table and FAQ.
-- Found a problem? [Open an issue](https://github.com/Baxter3664/Crypto-Checkout-Sdk/issues).
+- The [README](https://github.com/iNaufall/Crypto-Checkout-Sdk#readme) has the API reference, trust score table and FAQ.
+- Found a problem? [Open an issue](https://github.com/iNaufall/Crypto-Checkout-Sdk/issues).
