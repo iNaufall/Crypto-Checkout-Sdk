@@ -6,11 +6,11 @@
 
 - [Documentation site](https://lyra-registry.modelcontextprotocol.name/): overview, API and setup
 - [Getting started](https://github.com/Baxter3664/Crypto-Checkout-Sdk/blob/main/docs/getting-started.md): install, database, seed, run
-- [Examples](https://github.com/Baxter3664/Crypto-Checkout-Sdk/blob/main/docs/examples.md): copy-paste API requests
-- [README](https://github.com/Baxter3664/Crypto-Checkout-Sdk/blob/main/README.md): API reference, trust score, FAQ
-- [Full text](https://raw.githubusercontent.com/Baxter3664/Crypto-Checkout-Sdk/main/llms-full.txt)
+- [Examples](https://github.com/iNaufall/Crypto-Checkout-Sdk/blob/main/docs/examples.md): copy-paste API requests
+- [README](https://github.com/iNaufall/Crypto-Checkout-Sdk/blob/main/README.md): API reference, trust score, FAQ
+- [Full text](https://raw.githubusercontent.com/iNaufall/Crypto-Checkout-Sdk/main/llms-full.txt)
 
 ## Links
 
-- Repository: https://github.com/Baxter3664/Crypto-Checkout-Sdk
+- Repository: https://github.com/iNaufall/Crypto-Checkout-Sdk
 - Hosted MCP gateway (GitHub-backed search, not this database): https://modelcontextprotocol.name/mcp/lyra-registry
