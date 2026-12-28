@@ -1,10 +1,10 @@
 /* TEAM */
-Creator: Baxter3664
-GitHub: https://github.com/Baxter3664
+Creator: iNaufall
+GitHub: https://github.com/iNaufall
 From: Earth
 
 /* SITE */
-Last update: 2026-02-11
+Last update: 2026-02-28
 Language: English
 Doctype: Markdown
 Tools: VS Code, GitHub Codespaces, GitHub Copilot, Claude Code
