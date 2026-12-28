@@ -122,3 +122,4 @@ interface TrendingTool extends Tool {
   trendingScore: number;
   recentUsage: number;
 }
+
