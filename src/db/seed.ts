@@ -11,7 +11,6 @@
  * 4. Calculates trust scores
  * 5. Inserts into the registry database
  */
-
 import { neon } from '@neondatabase/serverless';
 import { drizzle } from 'drizzle-orm/neon-http';
 import { eq } from 'drizzle-orm';
