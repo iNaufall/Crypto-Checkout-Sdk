@@ -28,3 +28,4 @@ curl -sI https://lyra-registry.modelcontextprotocol.name | head -1   # HTTP/2 20
 ## Rollback
 
 In the Cloudflare dashboard open Workers & Pages, then lyra-registry, then Deployments, pick an earlier production deployment and choose Rollback.
+
