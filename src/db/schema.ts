@@ -8,7 +8,6 @@ import {
   uuid,
   index,
 } from 'drizzle-orm/pg-core';
-
 /**
  * Tools table - Main registry of all Lyra ecosystem tools
  */
